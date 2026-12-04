@@ -8,3 +8,4 @@ matplotlib
 joblib
 rasterio
 requests
+scipy

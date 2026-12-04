@@ -1,0 +1,5 @@
+system:index,district,paddy_ha_expected,paddy_ha_threshold,.geo
+00020000000000000402,Ratnapura,37706.40532912268,15302.18960323386,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00020000000000000408,Colombo,17582.43468226048,7500.686522162735,"{""type"":""MultiPoint"",""coordinates"":[]}"
+00020000000000000409,Gampaha,29123.788290493158,17337.800549034077,"{""type"":""MultiPoint"",""coordinates"":[]}"
+0002000000000000040a,Kalutara,27808.058128184828,17485.61014383278,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,6 @@
+district,dcs_gross_sown_ha,dcs_net_harvested_ha,map_v2_ha_at_0.5,map_v2_ha_expected,map_v3_ha_at_0.5,map_v3_ha_at_0.7,map_v3_ha_expected,ratio_v2_at_0.5,ratio_v3_at_0.5
+Colombo,3310,2805,7501,17582,4080,3145,5327,2.27,1.23
+Gampaha,9926,8423,17338,29124,12577,9652,15038,1.75,1.27
+Kalutara,9634,8884,17486,27808,11028,7942,14207,1.82,1.14
+Ratnapura,12004,10204,15302,37706,10458,7646,17031,1.27,0.87
+Total,34873,30315,57627,112220,38143,28385,51602,1.65,1.09
