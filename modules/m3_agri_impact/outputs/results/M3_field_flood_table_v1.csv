@@ -1,0 +1,101 @@
+fid,crop,district,hand,elv,occ,vh_before,drop_1202,drop_1208,drop_1220,drop_0101,drop_0113,drop_0125,drop_0206,max_drop_db,flood_evidence,wet_before,first_low_date,last_low_date,first_normal_date,days_min_seen,days_best,days_max,note
+COL_PAD_001,Paddy,Colombo,0.1319358675165329,29.68261442407874,0.0,-18.77,-1.88,-2.15,-2.79,-0.96,-3.17,-2.74,-2.81,-1.88,No,No,,,,,,,no new drop after the flood date
+COL_PAD_002,Paddy,Colombo,0.0,14.800000190734863,0.0,-17.41,-0.94,-2.13,-1.53,0.31,-2.19,1.75,-1.78,-0.94,No,No,,,,,,,no new drop after the flood date
+COL_PAD_003,Paddy,Colombo,0.2788731061908561,21.078874250600037,0.0,-19.55,-3.93,-3.07,-2.93,-2.15,-1.07,-2.3,-3.78,-3.07,No,No,,,,,,,no new drop after the flood date
+COL_PAD_004,Paddy,Colombo,0.2979181176749343,25.097919262084115,0.0,-18.7,-1.16,-2.15,-1.59,0.14,-2.19,-0.22,-2.65,-1.16,No,No,,,,,,,no new drop after the flood date
+COL_PAD_005,Paddy,Colombo,0.575076466306634,13.77507627557177,0.0,-17.06,-0.14,-3.14,-2.28,0.09,-1.49,-1.21,-1.97,-0.14,No,No,,,,,,,no new drop after the flood date
+COL_PAD_006,Paddy,Colombo,1.053352447787297,6.7277462757943205,0.0,-20.78,5.98,-1.01,0.15,1.09,-2.94,-3.6,-4.55,5.98,Yes,Yes,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,"new drop after the flood date; field was already dark before the flood (planned paddy water?), so treat with care"
+COL_PAD_007,Paddy,Colombo,2.364233221227324,9.841697026402295,0.0,-19.12,7.11,0.84,0.31,-1.18,-2.63,-3.14,-4.27,7.11,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+COL_PAD_008,Paddy,Colombo,0.4512054651027708,16.89982571696869,0.0,-18.69,-0.64,-2.37,-2.13,-2.21,-1.65,-1.74,-3.16,-0.64,No,No,,,,,,,no new drop after the flood date
+COL_PAD_009,Paddy,Colombo,0.1744353888332339,20.29651377660148,0.0,-18.64,-1.58,-2.31,-1.8,-0.98,-0.79,-1.13,-2.53,-1.58,No,No,,,,,,,no new drop after the flood date
+COL_PAD_010,Paddy,Colombo,3.0896483316678185,9.38964852240268,0.0,-20.84,-2.81,-3.32,-3.74,-3.97,-4.61,-4.63,-4.92,-2.81,No,Yes,,,,,,,no new drop after the flood date
+COL_PAD_011,Paddy,Colombo,0.3896922530914222,19.600896353414416,0.0,-18.61,-0.76,-2.96,-1.32,-2.11,-0.89,-1.02,-2.9,-0.76,No,No,,,,,,,no new drop after the flood date
+COL_PAD_012,Paddy,Colombo,0.0,12.600000381469728,0.0,-18.09,0.86,-2.31,-1.08,-1.25,0.75,-0.36,-3.26,0.86,No,No,,,,,,,no new drop after the flood date
+COL_TEA_001,Tea,Colombo,17.39269605915198,57.59269682209144,0.0,-18.77,-1.08,-1.38,-1.81,0.36,-2.09,-1.74,-1.2,-1.08,No,No,,,,,,,no new drop after the flood date
+COL_TEA_002,Tea,Colombo,68.0999984741211,162.8000030517578,0.0,-9.85,1.44,0.67,-0.41,0.52,1.76,3.55,3.42,1.44,No,No,,,,,,,no new drop after the flood date
+COL_OTH_001,Other,Colombo,,,,-13.76,-1.32,0.59,1.21,6.56,-1.05,-0.03,-0.43,0.59,No,No,,,,,,,no new drop after the flood date
+COL_OTH_002,Other,Colombo,6.800000190734863,12.300000190734863,0.0,-15.07,-0.06,0.86,1.91,0.99,1.5,-0.24,-2.23,0.86,No,No,,,,,,,no new drop after the flood date
+COL_OTH_003,Other,Colombo,0.3999996185302734,21.600000381469727,0.0,-14.13,-1.03,0.46,0.77,1.07,-1.37,-0.17,-1.93,0.46,No,No,,,,,,,no new drop after the flood date
+COL_OTH_004,Other,Colombo,6.214297910677548,18.613445254871284,0.0,-14.04,-0.15,-0.15,0.29,-0.02,-0.05,0.41,-1.49,-0.15,No,No,,,,,,,no new drop after the flood date
+COL_OTH_005,Other,Colombo,3.1897960390363425,9.189796039036343,0.0,-13.41,5.24,2.49,1.41,0.63,2.42,0.73,0.14,5.24,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+COL_OTH_006,Other,Colombo,11.935972896995947,17.922850674993136,0.0,-15.13,1.65,0.4,0.49,1.06,0.15,2.4,0.22,1.65,No,No,,,,,,,no new drop after the flood date
+COL_OTH_007,Other,Colombo,10.37947821841898,16.279478250208122,0.0,-14.26,-1.12,-0.87,0.25,-0.43,-0.52,0.38,-0.06,-0.87,No,No,,,,,,,no new drop after the flood date
+COL_OTH_008,Other,Colombo,9.834226646248087,36.93805551163819,0.0,-14.66,0.04,-1.36,-1.17,0.15,-0.62,1.58,-0.31,0.04,No,No,,,,,,,no new drop after the flood date
+COL_OTH_009,Other,Colombo,5.721100903432304,23.7211009034323,0.0,-13.57,2.4,2.58,2.7,1.05,2.16,2.0,1.73,2.58,No,No,,,,,,,no new drop after the flood date
+COL_OTH_010,Other,Colombo,4.298647537076638,22.19864715560691,0.0,-13.04,-0.29,-0.11,0.59,0.72,1.03,0.71,-0.32,-0.11,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_001,Paddy,Gampaha,3.0089751342667084,7.504334923748347,0.1369902081946952,-23.57,3.57,-1.96,-2.1,-1.67,-3.04,-4.41,-5.81,3.57,No,Yes,,,,,,,no new drop after the flood date
+GAM_PAD_002,Paddy,Gampaha,3.2461529126097504,10.04615310334461,0.0,-22.48,-2.08,-5.74,-4.36,-4.64,-5.2,-5.31,-6.03,-2.08,No,Yes,,,,,,,no new drop after the flood date
+GAM_PAD_003,Paddy,Gampaha,0.118491155582106,13.121361400770104,0.0,-17.78,-2.58,-2.53,-1.25,-0.47,-1.84,-0.56,-2.99,-2.53,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_005,Paddy,Gampaha,0.3355560355716281,10.535555844836765,0.0,-17.17,0.21,-1.9,0.7,0.14,-1.45,0.09,-0.75,0.21,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_004,Paddy,Gampaha,0.5328894925504934,6.376892642090354,0.0,-17.73,-2.62,-1.88,-1.27,-0.87,-1.61,-1.24,-1.87,-1.88,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_006,Paddy,Gampaha,1.0689553879014213,21.38961538211518,0.0,-19.21,-2.91,-2.69,-1.79,-0.84,-1.35,-1.95,-0.75,-2.69,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_007,Paddy,Gampaha,0.1784322288510019,36.97843146591156,0.0,-18.84,-1.75,-1.98,-1.13,-0.68,-2.27,-0.95,-1.63,-1.75,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_008,Paddy,Gampaha,0.5357282387382135,28.494993845245027,0.0,-20.09,-3.32,-3.62,-3.54,-3.8,-3.96,-3.46,-3.24,-3.32,No,Yes,,,,,,,no new drop after the flood date
+GAM_PAD_009,Paddy,Gampaha,2.1061912596947736,13.106191259694777,0.0,-17.36,7.35,-2.4,0.62,-0.96,-1.17,-1.91,-1.6,7.35,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+GAM_PAD_010,Paddy,Gampaha,1.648164231170817,9.201793475135462,0.0,-18.13,-0.46,-0.88,0.12,-1.15,-1.68,-0.61,-3.0,-0.46,No,No,,,,,,,no new drop after the flood date
+GAM_PAD_011,Paddy,Gampaha,2.7129099028451105,8.812909807477677,0.0,-17.58,8.16,-0.49,-0.25,-2.19,-1.06,-1.84,-1.5,8.16,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+GAM_PAD_012,Paddy,Gampaha,1.2558773047270118,17.855877686196745,0.0,-17.13,-2.01,-1.02,-0.62,0.83,0.18,0.0,-1.24,-1.02,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_001,Other,Gampaha,11.199999633895956,28.80630519552949,0.0,-12.66,1.0,2.15,1.9,1.16,-0.01,0.39,3.91,2.15,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_002,Other,Gampaha,53.53506435047497,90.49090774337968,0.0,-15.25,2.52,1.24,-1.25,-2.21,0.18,-1.01,0.66,2.52,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_003,Other,Gampaha,3.0962227599816683,7.796223046083963,0.0,-13.57,5.53,0.57,0.85,1.15,1.06,-0.04,1.33,5.53,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+GAM_OTH_004,Other,Gampaha,16.84504653360242,24.54504729654188,0.0,-14.61,0.2,0.94,0.63,0.45,-1.0,0.79,-0.01,0.94,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_005,Other,Gampaha,5.791287975214008,14.462303908591672,0.0,-13.84,0.67,-0.42,-0.27,0.9,0.57,1.17,-1.19,0.67,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_006,Other,Gampaha,7.140915841789886,12.840916366150928,0.0,-15.08,-1.32,-0.56,0.64,0.68,-0.3,-0.4,-0.69,-0.56,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_007,Other,Gampaha,14.218013089033237,18.459341215093417,0.0,-14.79,-0.08,-0.4,0.66,0.99,0.59,0.93,-0.04,-0.08,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_008,Other,Gampaha,0.9000005722045898,13.90000057220459,0.0,-13.95,-1.59,0.12,1.01,-1.37,-0.34,0.15,0.35,0.12,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_009,Other,Gampaha,26.82695804399665,52.893289903132974,0.0,-13.2,1.2,0.32,0.62,0.92,1.43,3.27,0.88,1.2,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_010,Other,Gampaha,4.771436016691849,9.471436302794142,0.0,-13.99,-0.45,0.95,1.39,1.86,2.1,0.97,0.58,0.95,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_011,Other,Gampaha,6.200000286102295,10.300000190734863,0.0,-16.44,8.77,3.46,-0.98,2.5,0.47,0.36,-2.23,8.77,Yes,No,2025-12-02,2025-12-08,2025-12-20,6.0,17.0,23.0,new drop after the flood date
+GAM_OTH_012,Other,Gampaha,4.011111471388075,8.4777782758077,0.0,-13.12,6.16,3.03,4.04,1.22,3.42,-1.85,0.42,6.16,Yes,No,2025-12-02,2025-12-20,2026-01-01,18.0,29.0,35.0,new drop after the flood date
+GAM_OTH_013,Other,Gampaha,3.7258427196674138,6.825842862718561,0.0,-15.41,5.7,1.92,2.65,4.09,0.74,-0.6,-0.53,5.7,Yes,No,2025-12-02,2025-12-02,2025-12-08,0.0,8.0,11.0,new drop after the flood date
+GAM_OTH_014,Other,Gampaha,4.896774322755876,9.596774608858173,0.0,-14.62,-0.47,-0.34,0.8,3.39,-0.51,3.37,0.49,-0.34,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_015,Other,Gampaha,7.401803995695775,14.10180452859413,0.0,-13.13,0.28,-0.47,-0.26,1.49,-0.04,0.33,0.4,0.28,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_016,Other,Gampaha,13.695238269105252,27.795238650574987,0.0,-13.27,-0.08,0.27,-0.03,0.29,0.05,-0.99,-0.65,0.27,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_018,Other,Gampaha,16.91446157308725,27.55446216289813,0.0,-14.69,1.09,1.01,1.48,1.09,0.54,1.5,0.41,1.09,No,No,,,,,,,no new drop after the flood date
+GAM_OTH_017,Other,Gampaha,2.3848275590216974,12.884827559021696,0.0,-14.02,0.54,0.3,0.76,-0.43,0.93,0.85,-0.04,0.54,No,No,,,,,,,no new drop after the flood date
+RAT_PAD_001,Paddy,Ratnapura,0.6513465919241999,19.439823557788436,0.0,-21.64,-4.34,-4.7,-6.79,-6.17,-6.65,-7.19,-6.33,-4.34,No,Yes,,,,,,,no new drop after the flood date
+RAT_PAD_002,Paddy,Ratnapura,1.0154578752704102,17.49424560638467,0.0,-23.93,-3.95,-4.34,-6.58,-6.45,-7.37,-7.9,-7.77,-3.95,No,Yes,,,,,,,no new drop after the flood date
+RAT_PAD_004,Paddy,Ratnapura,13.562298771965605,521.9622926684499,0.0,-16.28,-0.86,-1.8,0.71,1.22,-0.23,3.01,2.16,-0.86,No,No,,,,,,,no new drop after the flood date
+RAT_PAD_006,Paddy,Ratnapura,1.6972768738795891,20.89727763681904,0.0,-19.85,2.27,1.04,4.89,-2.58,-4.18,-4.71,-5.36,2.27,No,No,,,,,,,no new drop after the flood date
+RAT_PAD_003,Paddy,Ratnapura,3.47103991130791,27.17104067424736,0.0,-19.1,-2.17,-2.68,-2.1,-1.95,-3.19,-3.18,-3.57,-2.17,No,No,,,,,,,no new drop after the flood date
+RAT_PAD_005,Paddy,Ratnapura,0.8571743614047936,85.05824421665967,0.0,-19.87,-2.18,-3.5,-2.77,-3.33,-3.17,-2.36,-3.57,-2.18,No,No,,,,,,,no new drop after the flood date
+RAT_PAD_007,Paddy,Ratnapura,2.493666658103022,20.993666658103024,0.0,-21.33,-4.87,-4.72,-4.29,-5.54,-5.55,-4.9,-7.11,-4.72,No,Yes,,,,,,,no new drop after the flood date
+RAT_PAD_008,Paddy,Ratnapura,1.4949180868997198,24.84222130800518,0.0,-21.22,-4.69,-4.57,-4.2,-5.31,-4.46,-4.96,-5.4,-4.57,No,Yes,,,,,,,no new drop after the flood date
+RAT_PAD_009,Paddy,Ratnapura,0.4186639916406918,22.61866475458014,0.0,-20.3,-3.29,-4.91,-4.37,-6.03,-4.72,-4.65,-3.44,-3.29,No,Yes,,,,,,,no new drop after the flood date
+RAT_PAD_010,Paddy,Ratnapura,1.5976365214646462,24.831818240387268,0.0,-19.6,-3.95,-2.73,-4.32,-3.57,-3.37,-3.14,-3.0,-2.73,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_001,Tea,Ratnapura,56.53673628264783,241.23673323089,0.0,-16.41,-0.38,-0.22,1.26,0.5,-0.05,0.82,-0.07,-0.22,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_002,Tea,Ratnapura,82.52000608701962,128.3924415382179,0.0,-12.17,-1.12,-3.26,-2.27,0.18,0.54,6.24,0.64,-1.12,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_003,Tea,Ratnapura,18.100008964538578,275.20001506805426,0.0,-11.63,0.51,-1.44,-0.24,-1.02,0.46,0.85,-1.81,0.51,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_004,Tea,Ratnapura,43.29998779296875,300.3999938964844,0.0,-16.65,1.94,-1.11,0.04,-1.77,-1.25,2.0,-3.02,1.94,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_005,Tea,Ratnapura,16.00369601779514,273.1037021213108,0.0,-16.05,0.67,-1.24,-2.18,0.56,-1.24,-0.91,-2.06,0.67,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_006,Tea,Ratnapura,29.72207383823655,306.12206773472093,0.0,-11.39,0.83,-0.8,0.58,1.95,0.3,0.43,0.14,0.83,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_007,Tea,Ratnapura,85.300048828125,635.1000366210938,0.0,-13.13,2.25,1.98,1.88,2.45,2.46,5.4,2.11,2.25,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_008,Tea,Ratnapura,234.9351893324103,958.7414529377922,0.0,-15.32,0.93,-0.72,0.32,-0.27,0.5,2.34,0.5,0.93,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_009,Tea,Ratnapura,50.96355193607389,350.5635580395895,0.0,-13.88,0.8,0.18,0.64,0.99,0.48,1.96,1.14,0.8,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_010,Tea,Ratnapura,215.60003662109372,1107.7000732421875,0.0,-15.73,0.09,0.22,-2.35,-1.66,-0.64,-0.89,-2.19,0.22,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_011,Tea,Ratnapura,37.91322009984031,327.9902879182659,0.0,-11.89,0.24,-0.99,-0.41,0.62,1.11,1.8,-0.33,0.24,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_012,Tea,Ratnapura,50.46592068142361,307.0659267849392,0.0,-16.91,1.4,-1.07,0.05,2.0,1.3,1.98,1.63,1.4,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_013,Tea,Ratnapura,75.90243902439025,355.9024390243903,0.0,-19.97,-2.39,-2.96,-1.0,-0.96,-0.41,-1.36,-3.42,-2.39,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_014,Tea,Ratnapura,13.41568711224724,292.86928363874847,0.0,-12.72,-1.01,-0.36,-1.27,0.46,-1.4,1.45,-2.25,-0.36,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_015,Tea,Ratnapura,12.740595938590577,290.85684668836257,0.0,-19.29,-2.66,-1.91,-2.41,-1.77,-2.24,-2.28,-1.76,-1.91,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_016,Tea,Ratnapura,74.5,348.1000061035156,0.0,-19.24,2.88,-2.34,-1.85,3.9,0.05,2.17,-1.86,2.88,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_017,Tea,Ratnapura,30.875124749904725,339.96683066763524,0.0,-12.79,-0.2,0.17,-0.68,1.09,1.33,2.4,-0.02,0.17,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_018,Tea,Ratnapura,5.100006103515625,258.1000061035156,0.0,-10.35,1.09,1.24,4.62,3.89,2.13,4.05,2.88,1.24,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_020,Tea,Ratnapura,40.95589282976484,313.0242347899558,0.0,-10.0,1.65,0.59,-0.4,2.4,2.63,4.19,0.38,1.65,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_023,Tea,Ratnapura,72.50812896663996,334.58626503168153,0.0,-16.33,0.37,0.99,-0.97,2.14,-0.27,1.34,-0.42,0.99,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_019,Tea,Ratnapura,99.07017911191018,630.6264996054946,0.0,-14.19,2.58,0.7,0.59,3.15,3.5,1.08,0.92,2.58,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_021,Tea,Ratnapura,62.02968000657488,533.5168209264774,0.0,-15.24,3.12,1.72,0.29,3.05,0.92,2.03,-0.38,3.12,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_022,Tea,Ratnapura,4.565852467606708,390.3658707781536,0.0,-16.99,1.12,1.54,0.18,4.03,0.6,1.07,0.06,1.54,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_024,Tea,Ratnapura,6.310105227352528,303.74045348435305,0.0,-14.87,-0.11,-1.2,-0.85,3.32,0.23,1.25,-1.62,-0.11,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_025,Tea,Ratnapura,19.34570944649833,414.62000841413226,0.0,-14.15,-1.32,-0.88,-2.47,0.57,1.49,0.2,-1.15,-0.88,No,No,,,,,,,no new drop after the flood date
+RAT_TEA_026,Tea,Ratnapura,88.81520854312366,993.1151963360924,0.0,-17.83,1.44,1.16,1.22,0.92,0.18,2.42,0.47,1.44,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_001,Other,Ratnapura,27.09393934770064,135.99394087357956,0.0,-12.81,1.4,0.21,2.06,-0.29,0.75,1.56,3.21,1.4,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_002,Other,Ratnapura,78.84411332481785,177.34411332481784,0.0,-10.84,1.57,0.84,1.04,1.25,1.44,1.33,1.14,1.57,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_003,Other,Ratnapura,29.795001941257052,77.29500194125706,0.0,-12.29,0.42,-2.01,0.91,2.44,1.0,-0.54,2.37,0.42,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_004,Other,Ratnapura,66.61828396925286,133.01828549513175,0.0,-11.8,0.25,0.1,0.35,-1.55,-0.35,-0.34,0.02,0.25,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_005,Other,Ratnapura,8.16550869150829,73.1912469322651,0.0,-14.89,0.75,0.57,0.38,0.85,0.67,2.39,0.87,0.75,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_006,Other,Ratnapura,5.319925571735435,82.01993014937216,0.0,-14.21,0.56,0.82,0.59,1.34,1.93,1.4,1.33,0.82,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_007,Other,Ratnapura,11.156080098054847,81.3473489068479,0.0,-14.57,0.82,1.49,1.46,0.26,1.13,0.99,0.54,1.49,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_008,Other,Ratnapura,5.474290908681051,70.41845554959583,0.0,-10.17,0.62,0.98,1.4,0.23,0.54,1.42,0.42,0.98,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_009,Other,Ratnapura,13.994490379968845,90.69449495760556,0.0,-13.47,2.38,1.52,0.72,1.07,0.88,1.23,2.34,2.38,No,No,,,,,,,no new drop after the flood date
+RAT_OTH_010,Other,Ratnapura,23.67535897959833,96.51304471665532,0.0,-12.95,-1.18,-0.06,0.54,1.76,0.09,4.33,4.31,-0.06,No,No,,,,,,,no new drop after the flood date
