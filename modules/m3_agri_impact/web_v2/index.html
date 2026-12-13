@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FloodSense-LK M3: Paddy and Flood Impact (v2)</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="brand-mark"></div>
+    <div><h1>FloodSense-LK · M3 Paddy and Flood Impact</h1>
+    <p>Kelani basin: Colombo, Gampaha, Kalutara, Ratnapura · Cyclone Ditwah, 27 Nov 2025</p></div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="map" class="on">Map</button>
+    <button data-tab="areas">Areas</button>
+    <button data-tab="fields">Reference fields</button>
+    <button data-tab="valid">Validation</button>
+    <button data-tab="method">Method and limits</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-map" class="tab on">
+    <div id="map"></div>
+    <div id="panel" class="card">
+      <button id="panel-toggle">Layers</button>
+      <div id="panel-body">
+        <div class="lbl">District</div>
+        <select id="district"></select>
+        <div class="lbl">Layers</div>
+        <div id="layers"></div>
+        <div class="lbl">Reference fields</div>
+        <label class="layer-row"><input type="checkbox" id="show-fields" checked> Show 100 reference fields</label>
+        <label class="layer-row"><input type="checkbox" id="only-paddy"> Paddy fields only</label>
+        <div class="lbl">Layer opacity</div>
+        <input type="range" id="opacity" min="20" max="100" value="85">
+        <div class="lbl">Basemap</div>
+        <div class="seg" id="basemap"><button data-b="osm" class="on">Streets</button><button data-b="sat">Satellite</button><button data-b="none">None</button></div>
+        <p class="hint">Click a field to see its flood evidence, stage and NDVI line.</p>
+      </div>
+    </div>
+    <div id="stats" class="card"></div>
+  </section>
+  <section id="tab-areas" class="tab"><div class="page" id="areas-page"></div></section>
+  <section id="tab-fields" class="tab"><div class="page" id="fields-page"></div></section>
+  <section id="tab-valid" class="tab"><div class="page" id="valid-page"></div></section>
+  <section id="tab-method" class="tab"><div class="page" id="method-page"></div></section>
+</main>
+<div id="error" hidden></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

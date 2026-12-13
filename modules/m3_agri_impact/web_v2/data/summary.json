@@ -1,0 +1,768 @@
+{
+ "generated": "2026-12-12",
+ "title": "Agricultural and Livelihood Impact Assessment",
+ "scope": "Kelani basin: Colombo, Gampaha, Kalutara, Ratnapura. Cyclone Ditwah, 27 Nov 2025. Flood only.",
+ "districts": [
+  "Colombo",
+  "Gampaha",
+  "Kalutara",
+  "Ratnapura"
+ ],
+ "layers": [
+  {
+   "id": "flooded_paddy",
+   "name": "Flooded paddy (likely paddy and flood)",
+   "group": "Flood and paddy together",
+   "file": "data/img/flooded_paddy.png",
+   "bounds": [
+    [
+     6.228738517027938,
+     79.81657063541725
+    ],
+    [
+     7.330252718415295,
+     80.95383778511257
+    ]
+   ],
+   "on": true,
+   "color": "#e31a1c"
+  },
+  {
+   "id": "paddy_likely",
+   "name": "Likely paddy (50 to 99%)",
+   "group": "Paddy map (v3)",
+   "file": "data/img/paddy_likely.png",
+   "bounds": [
+    [
+     6.228738517027938,
+     79.81657063541725
+    ],
+    [
+     7.330252718415295,
+     80.95383778511257
+    ]
+   ],
+   "on": true,
+   "color": "#1b9e3a"
+  },
+  {
+   "id": "paddy_possible",
+   "name": "Possible paddy (20 to 49%)",
+   "group": "Paddy map (v3)",
+   "file": "data/img/paddy_possible.png",
+   "bounds": [
+    [
+     6.228738517027938,
+     79.81657063541725
+    ],
+    [
+     7.330252718415295,
+     80.95383778511257
+    ]
+   ],
+   "on": false,
+   "color": "#f0c419"
+  },
+  {
+   "id": "paddy_unlikely",
+   "name": "Unlikely paddy (5 to 19%)",
+   "group": "Paddy map (v3)",
+   "file": "data/img/paddy_unlikely.png",
+   "bounds": [
+    [
+     6.228738517027938,
+     79.81657063541725
+    ],
+    [
+     7.330252718415295,
+     80.95383778511257
+    ]
+   ],
+   "on": false,
+   "color": "#d9d2a0"
+  },
+  {
+   "id": "flood_both",
+   "name": "Flood: radar and optical agree",
+   "group": "Flood map (v2), Cyclone Ditwah 27 Nov 2025",
+   "file": "data/img/flood_both.png",
+   "bounds": [
+    [
+     6.228558853971115,
+     79.81648080388885
+    ],
+    [
+     7.330252718415296,
+     80.9540174481694
+    ]
+   ],
+   "on": true,
+   "color": "#08306b"
+  },
+  {
+   "id": "flood_radar_only",
+   "name": "Flood: radar only",
+   "group": "Flood map (v2), Cyclone Ditwah 27 Nov 2025",
+   "file": "data/img/flood_radar_only.png",
+   "bounds": [
+    [
+     6.228558853971115,
+     79.81648080388885
+    ],
+    [
+     7.330252718415296,
+     80.9540174481694
+    ]
+   ],
+   "on": true,
+   "color": "#2171b5"
+  },
+  {
+   "id": "flood_optical_only",
+   "name": "Flood: optical only (one image, 30 Nov)",
+   "group": "Flood map (v2), Cyclone Ditwah 27 Nov 2025",
+   "file": "data/img/flood_optical_only.png",
+   "bounds": [
+    [
+     6.228558853971115,
+     79.81648080388885
+    ],
+    [
+     7.330252718415296,
+     80.9540174481694
+    ]
+   ],
+   "on": true,
+   "color": "#41b6c4"
+  },
+  {
+   "id": "uncertain_dark",
+   "name": "Dark before the flood (cannot tell)",
+   "group": "Flood map (v2), Cyclone Ditwah 27 Nov 2025",
+   "file": "data/img/uncertain_dark.png",
+   "bounds": [
+    [
+     6.228558853971115,
+     79.81648080388885
+    ],
+    [
+     7.330252718415296,
+     80.9540174481694
+    ]
+   ],
+   "on": false,
+   "color": "#ff9800"
+  },
+  {
+   "id": "perm_water",
+   "name": "Permanent water (not analysed)",
+   "group": "Flood map (v2), Cyclone Ditwah 27 Nov 2025",
+   "file": "data/img/perm_water.png",
+   "bounds": [
+    [
+     6.228558853971115,
+     79.81648080388885
+    ],
+    [
+     7.330252718415296,
+     80.9540174481694
+    ]
+   ],
+   "on": false,
+   "color": "#9e9e9e"
+  }
+ ],
+ "areas": [
+  {
+   "district": "Colombo",
+   "dcs_gross_sown_ha": 3310.0,
+   "dcs_net_harvested_ha": 2805.0,
+   "map_ha_at_0_5": 4080.0,
+   "map_ha_at_0_7": 3145.0,
+   "map_ha_expected": 5327.0,
+   "ratio_at_0_5": 1.23,
+   "paddy_analysed_ha": 3236.592238594329,
+   "paddy_flood_ha": 1060.4744419374304,
+   "paddy_flood_both_ha": 659.0426517956689,
+   "paddy_flood_radar_only_ha": 67.05084080398082,
+   "paddy_flood_optical_only_ha": 334.3809493377804,
+   "paddy_uncertain_dark_ha": 30.62358167618513
+  },
+  {
+   "district": "Gampaha",
+   "dcs_gross_sown_ha": 9926.0,
+   "dcs_net_harvested_ha": 8423.0,
+   "map_ha_at_0_5": 12577.0,
+   "map_ha_at_0_7": 9652.0,
+   "map_ha_expected": 15038.0,
+   "ratio_at_0_5": 1.27,
+   "paddy_analysed_ha": 9972.04544278412,
+   "paddy_flood_ha": 3085.804062859421,
+   "paddy_flood_both_ha": 1133.6043648530451,
+   "paddy_flood_radar_only_ha": 103.89818520572256,
+   "paddy_flood_optical_only_ha": 1848.3015128006527,
+   "paddy_uncertain_dark_ha": 20.991523369387085
+  },
+  {
+   "district": "Kalutara",
+   "dcs_gross_sown_ha": 9634.0,
+   "dcs_net_harvested_ha": 8884.0,
+   "map_ha_at_0_5": 11028.0,
+   "map_ha_at_0_7": 7942.0,
+   "map_ha_expected": 14207.0,
+   "ratio_at_0_5": 1.14,
+   "paddy_analysed_ha": 7617.686559614309,
+   "paddy_flood_ha": 822.3096230824498,
+   "paddy_flood_both_ha": 342.00937155981865,
+   "paddy_flood_radar_only_ha": 165.7219422254492,
+   "paddy_flood_optical_only_ha": 314.57830929718176,
+   "paddy_uncertain_dark_ha": 144.00939436239355
+  },
+  {
+   "district": "Ratnapura",
+   "dcs_gross_sown_ha": 12004.0,
+   "dcs_net_harvested_ha": 10204.0,
+   "map_ha_at_0_5": 10458.0,
+   "map_ha_at_0_7": 7646.0,
+   "map_ha_expected": 17031.0,
+   "ratio_at_0_5": 0.87,
+   "paddy_analysed_ha": 7769.158538210597,
+   "paddy_flood_ha": 1356.351927777102,
+   "paddy_flood_both_ha": 90.32214255572536,
+   "paddy_flood_radar_only_ha": 827.4272333368659,
+   "paddy_flood_optical_only_ha": 438.6025518845109,
+   "paddy_uncertain_dark_ha": 503.0930019663245
+  }
+ ],
+ "areas_total": {
+  "dcs_gross_sown_ha": 34873.0,
+  "map_ha_at_0_5": 38143.0,
+  "map_ha_at_0_7": 28385.0,
+  "map_ha_expected": 51602.0,
+  "ratio_at_0_5": 1.09
+ },
+ "strata": [
+  {
+   "id": 1,
+   "name": "Likely paddy",
+   "prob": "50 to 99%",
+   "area_ha": 38081.0,
+   "points": 50,
+   "paddy": 34,
+   "not_paddy": 8,
+   "not_sure": 8
+  },
+  {
+   "id": 2,
+   "name": "Possible paddy",
+   "prob": "20 to 49%",
+   "area_ha": 25625.3,
+   "points": 35,
+   "paddy": 11,
+   "not_paddy": 21,
+   "not_sure": 3
+  },
+  {
+   "id": 3,
+   "name": "Unlikely paddy",
+   "prob": "5 to 19%",
+   "area_ha": 64164.9,
+   "points": 35,
+   "paddy": 2,
+   "not_paddy": 29,
+   "not_sure": 4
+  },
+  {
+   "id": 4,
+   "name": "Very unlikely",
+   "prob": "0 to 4%",
+   "area_ha": 572865.7,
+   "points": 30,
+   "paddy": 0,
+   "not_paddy": 30,
+   "not_sure": 0
+  }
+ ],
+ "corrected_area": [
+  {
+   "label": "Without the 'Not sure' points",
+   "ha": 43776,
+   "low": 35342,
+   "high": 52210
+  },
+  {
+   "label": "'Not sure' counted as Not paddy",
+   "ha": 37615,
+   "low": 29504,
+   "high": 45727
+  },
+  {
+   "label": "'Not sure' counted as Paddy",
+   "ha": 53238,
+   "low": 43280,
+   "high": 63196
+  }
+ ],
+ "fields": {
+  "n_fields": 100,
+  "n_paddy": 34,
+  "flood_evidence": {
+   "No": 25,
+   "Probable (optical only)": 5,
+   "Yes (radar and optical)": 4
+  },
+  "stage": {
+   "seedling": 20,
+   "tillering": 11,
+   "prepared or just planted (dark, no growth signal yet)": 3
+  },
+  "ndvi_check": {
+   "supports": 33,
+   "radar found no planting": 1
+  }
+ },
+ "paddy_fields": [
+  {
+   "fid": "COL_PAD_001",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "medium",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.39,
+   "ndvi_after": 0.736,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_002",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "none",
+   "planting_date": null,
+   "ndvi_before": 0.247,
+   "ndvi_after": 0.892,
+   "ndvi_check": "radar found no planting"
+  },
+  {
+   "fid": "COL_PAD_003",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.205,
+   "ndvi_after": 0.679,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_004",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "medium",
+   "planting_date": "2025-10-21",
+   "ndvi_before": 0.454,
+   "ndvi_after": 0.744,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_005",
+   "district": "Colombo",
+   "flood_evidence_v2": "Probable (optical only)",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "medium",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.411,
+   "ndvi_after": 0.003,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_006",
+   "district": "Colombo",
+   "flood_evidence_v2": "Yes (radar and optical)",
+   "flood_any": 0.935,
+   "flood_both": 0.525,
+   "stage_v2": "prepared or just planted (dark, no growth signal yet)",
+   "stage_confidence": "low",
+   "planting_date": null,
+   "ndvi_before": 0.353,
+   "ndvi_after": -0.465,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_007",
+   "district": "Colombo",
+   "flood_evidence_v2": "Yes (radar and optical)",
+   "flood_any": 0.983,
+   "flood_both": 0.887,
+   "stage_v2": "seedling",
+   "stage_confidence": "low",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.194,
+   "ndvi_after": -0.426,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_008",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "medium",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.393,
+   "ndvi_after": 0.633,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_009",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.518,
+   "ndvi_after": 0.754,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_010",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.331,
+   "ndvi_after": 0.474,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_011",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "medium",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.292,
+   "ndvi_after": 0.676,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "COL_PAD_012",
+   "district": "Colombo",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "low",
+   "planting_date": null,
+   "ndvi_before": 0.315,
+   "ndvi_after": 0.633,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_001",
+   "district": "Gampaha",
+   "flood_evidence_v2": "Probable (optical only)",
+   "flood_any": 1.0,
+   "flood_both": 0.134,
+   "stage_v2": "prepared or just planted (dark, no growth signal yet)",
+   "stage_confidence": "low",
+   "planting_date": null,
+   "ndvi_before": 0.195,
+   "ndvi_after": -0.59,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_002",
+   "district": "Gampaha",
+   "flood_evidence_v2": "Probable (optical only)",
+   "flood_any": 0.984,
+   "flood_both": 0.18,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.091,
+   "ndvi_after": -0.564,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_003",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.262,
+   "ndvi_after": 0.638,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_005",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-10-21",
+   "ndvi_before": 0.323,
+   "ndvi_after": 0.631,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_004",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-10-21",
+   "ndvi_before": 0.245,
+   "ndvi_after": 0.632,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_006",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.489,
+   "ndvi_after": 0.744,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_007",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.408,
+   "ndvi_after": 0.739,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_008",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.206,
+   "ndvi_after": 0.553,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_009",
+   "district": "Gampaha",
+   "flood_evidence_v2": "Yes (radar and optical)",
+   "flood_any": 0.739,
+   "flood_both": 0.482,
+   "stage_v2": "tillering",
+   "stage_confidence": "low",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.258,
+   "ndvi_after": -0.449,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_010",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-10-21",
+   "ndvi_before": 0.281,
+   "ndvi_after": 0.694,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_011",
+   "district": "Gampaha",
+   "flood_evidence_v2": "Yes (radar and optical)",
+   "flood_any": 1.0,
+   "flood_both": 0.832,
+   "stage_v2": "seedling",
+   "stage_confidence": "low",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.262,
+   "ndvi_after": -0.434,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "GAM_PAD_012",
+   "district": "Gampaha",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.27,
+   "ndvi_after": 0.754,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_001",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.244,
+   "ndvi_after": 0.578,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_002",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "Probable (optical only)",
+   "flood_any": 0.852,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.155,
+   "ndvi_after": -0.308,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_004",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "low",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.552,
+   "ndvi_after": 0.554,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_006",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "Probable (optical only)",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "prepared or just planted (dark, no growth signal yet)",
+   "stage_confidence": "low",
+   "planting_date": null,
+   "ndvi_before": 0.152,
+   "ndvi_after": -0.307,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_003",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "tillering",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-02",
+   "ndvi_before": 0.602,
+   "ndvi_after": 0.8,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_005",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.187,
+   "ndvi_after": 0.51,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_007",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.337,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.283,
+   "ndvi_after": 0.314,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_008",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.301,
+   "ndvi_after": 0.66,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_009",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.215,
+   "ndvi_after": 0.716,
+   "ndvi_check": "supports"
+  },
+  {
+   "fid": "RAT_PAD_010",
+   "district": "Ratnapura",
+   "flood_evidence_v2": "No",
+   "flood_any": 0.0,
+   "flood_both": 0.0,
+   "stage_v2": "seedling",
+   "stage_confidence": "high",
+   "planting_date": "2025-11-14",
+   "ndvi_before": 0.298,
+   "ndvi_after": 0.685,
+   "ndvi_check": "supports"
+  }
+ ]
+}
